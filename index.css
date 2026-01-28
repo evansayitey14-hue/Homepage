@@ -1,0 +1,291 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height:350vh;
+    background: linear-gradient(165deg, #214b93 50%, hsl(0, 100%, 98%) 50%);
+    background-repeat:inherit;
+    width:100vw ;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.section-header{
+    max-height: 75vh;
+    width: calc(100vh + 400px);
+    box-shadow: 10px 5px 5px rgb(72, 70, 70) ;
+    border: none;
+    background-color:  rgb(216, 209, 209);
+    position: absolute;
+    top: -5px;
+    margin-top: 50px;
+    overflow:visible;
+    padding: 10px;
+
+    
+
+}
+.section-header h2{
+    text-align: center;
+    margin-top: 50px;
+    font-size: 50px;
+}
+.section-header p {
+    font-size: 19px;
+    line-height: 1.5;
+
+}
+.image-container{
+   min-height: 90vh;
+   margin-top: 20px;
+   width: 65vh;
+   position: relative;
+   top: -430px;
+   left: -90px;
+   background-image: url('nolstagic.jpg');
+   background-position: center;
+   background-size:cover ;
+}
+.name{
+    position: relative;
+    top: -20px;
+    left: -380px;
+    color: whitesmoke;
+    font-size: 50px;
+    z-index: 100;
+    font-family:roboto;
+    line-height: 2px;
+    letter-spacing: 0.5rem;
+  
+}
+.wrapper{
+    width: 690px;
+    position: relative;
+    left: 340px;
+    top: 40px;
+    z-index: 1;
+}
+.links{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 7px;
+    width: 200px;
+    height: 200px;
+    position: relative;
+    top: -550px;
+    left: 700px;
+
+}
+.box{
+    width: 70px;
+    height: 70px;
+    position: relative;
+    padding: 5px;
+}
+.grid-section{
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    background-color: transparent;
+    right: 10px;
+    top: 150px;
+    display: grid;
+    grid-column: 1fr 1fr;
+    grid-row: 1fr 1fr 1fr;
+    gap: 30px;
+}
+.grid-section h3{
+    font-size: 30px;
+    margin-left: 100px;
+}
+.grid{
+    width: 370px;
+    height: 450px;
+    background-color: rgb(236, 236, 236);
+    box-shadow: 10px 15px 15px rgb(122, 113, 113);
+    border: none;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+}
+.firstFlex{
+    display: flex;
+    justify-content: center;
+    row-gap: 15px;
+    column-gap:25px ;
+}
+.secondFlex{
+    display: flex;
+    justify-content: center;
+    row-gap: 15px;
+    column-gap: 25px;
+}
+
+
+.firstProject {
+    width: auto;
+    height: 250px;
+    background-color: rgb(166, 38, 38);
+}
+.secondProject{
+    width: auto;
+    height:250px;
+    background-color: rgb(38, 85, 166);
+}
+.thirdProject{
+    width: auto;
+    height:250px;
+    background-color: rgb(47, 175, 132);
+}
+
+.fourthProject{
+    width: auto;
+    height:250px;
+    background-color: rgb(217, 54, 206);
+}
+
+.fiveProject{
+    width: auto;
+    height:250px;
+    background-color: rgb(221, 176, 30);
+}
+.sixthProject{
+    width: auto;
+    height: 250px;
+    background-color: rgb(30, 164, 221);
+
+}
+
+
+.projectName{
+    font-weight: bold;
+    width: auto;
+    height: 50px;
+    padding: 10px;
+    display: flex;
+    flex-direction:row;
+    justify-content: space-between;
+    align-items: center;
+  
+
+}
+
+.icon{
+    height: 40px;
+    width: 40px;
+}
+.projectLinks{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.footer{
+    min-height: 80vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    top: 600px;
+    width: 100vw;
+    background-color: #3c82f9;
+
+}
+.gridf{
+    height: 400px;
+    width: 600px;
+}
+.image{
+    background-image: url('nolstagic.jpg');
+    background-position: center;
+    background-size: cover;
+}
+.info{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    color: white;
+}
+.footer-icon{
+    display: flex;
+    position: relative;
+    top: 40px;
+}
+
+
+
+/*media*/
+@media (width < 768px ){
+    body{
+        width: auto;
+        background: linear-gradient(165deg, #0a162d 50%, hsl(0, 10%, 80%) 50%);
+
+    }
+    .section-header{
+        width: 87vw;
+        min-height: 95vh;
+    }
+    .image-container{
+        min-height: 95vh;
+        width: 450px;
+        box-shadow: 10px 5px 5px rgb(72, 70, 70) ;
+        border: none;
+        background-color:  rgb(216, 209, 209);
+        position: absolute;
+        top: -50px;
+        left: 90px;
+        margin-top: 50px;
+        overflow:visible;
+        padding: 10px;
+
+    }
+   .wrapper p {
+    color: white;
+    line-height: 1.4;
+    position: relative;
+    bottom: 120px;
+    right: 250px;
+    width: 400px;
+
+   }
+   .name{
+    color: red;
+    position: relative;
+    left: 120px;
+    font-size: 20px;
+    top: -20px;
+   }
+   .links{
+    position: relative;
+    top: -30px;
+    left: 240px;
+    background-color: whitesmoke;
+    display: flex;
+    justify-content: flex-end;
+    opacity: 0.8;
+    height: auto;
+   }
+   .grid-section{
+    display: flex;
+    flex-direction: column;
+   }
+   .firstFlex, .secondFlex{
+    flex-direction: column;
+    align-items: center;
+   }
+   .footer{
+    position: relative;
+    top: 150em;
+   }
+
+}
+
+ 
